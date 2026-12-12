@@ -1,0 +1,410 @@
+[
+  {
+    "filename": "hr_travel_policy.md",
+    "doc_id": "hr_travel_policy",
+    "title": "Travel and Expense Policy",
+    "department": "HR",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "finance",
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  {
+    "filename": "hr_pto_leave_policy.md",
+    "doc_id": "hr_pto_leave_policy",
+    "title": "Paid Time Off and Leave Policy",
+    "department": "HR",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "finance",
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-09-20"
+  },
+  {
+    "filename": "hr_onboarding_guide.md",
+    "doc_id": "hr_onboarding_guide",
+    "title": "New Hire Onboarding Guide",
+    "department": "HR",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "finance",
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-11-01"
+  },
+  {
+    "filename": "hr_benefits_handbook.pdf",
+    "doc_id": "hr_benefits_handbook",
+    "title": "Employee Benefits Handbook 2026",
+    "department": "HR",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "finance",
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-10-01"
+  },
+  {
+    "filename": "hr_remote_work_policy.docx",
+    "doc_id": "hr_remote_work_policy",
+    "title": "Hybrid and Remote Work Policy",
+    "department": "HR",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "finance",
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-08-18"
+  },
+  {
+    "filename": "hr_code_of_conduct.docx",
+    "doc_id": "hr_code_of_conduct",
+    "title": "Workplace Code of Conduct and Ethics",
+    "department": "HR",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "finance",
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-07-10"
+  },
+  {
+    "filename": "hr_salary_bands.docx",
+    "doc_id": "hr_salary_bands",
+    "title": "2026 Compensation Bands and Equity Guidelines",
+    "department": "HR",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "hr",
+      "finance",
+      "exec"
+    ],
+    "last_updated": "2026-11-05"
+  },
+  {
+    "filename": "it_vpn_setup.md",
+    "doc_id": "it_vpn_setup",
+    "title": "Corporate VPN and MFA Setup Guide",
+    "department": "IT",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "finance",
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-10-22"
+  },
+  {
+    "filename": "it_password_mfa_policy.md",
+    "doc_id": "it_password_mfa_policy",
+    "title": "Password, Authentication, and Session Security Policy",
+    "department": "IT",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "finance",
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-09-12"
+  },
+  {
+    "filename": "it_hardware_procurement.docx",
+    "doc_id": "it_hardware_procurement",
+    "title": "IT Hardware Procurement and Refresh Policy",
+    "department": "IT",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "finance",
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-08-30"
+  },
+  {
+    "filename": "it_software_licensing.md",
+    "doc_id": "it_software_licensing",
+    "title": "Software Procurement and SaaS Licensing Policy",
+    "department": "IT",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "finance",
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-10-08"
+  },
+  {
+    "filename": "it_data_classification.pdf",
+    "doc_id": "it_data_classification",
+    "title": "Enterprise Data Classification and Handling Standard",
+    "department": "IT",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "finance",
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-09-28"
+  },
+  {
+    "filename": "it_security_audit.pdf",
+    "doc_id": "it_security_audit",
+    "title": "2026 Penetration Test and SOC2 Type II Audit Summary",
+    "department": "IT",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "engineer",
+      "exec"
+    ],
+    "last_updated": "2026-11-12"
+  },
+  {
+    "filename": "eng_incident_runbook.md",
+    "doc_id": "eng_incident_runbook",
+    "title": "Production Incident Response Runbook",
+    "department": "Engineering",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "engineer",
+      "exec"
+    ],
+    "last_updated": "2026-10-30"
+  },
+  {
+    "filename": "eng_dev_environment_setup.md",
+    "doc_id": "eng_dev_environment_setup",
+    "title": "Developer Environment Setup Guide",
+    "department": "Engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "exec"
+    ],
+    "last_updated": "2026-09-15"
+  },
+  {
+    "filename": "eng_git_ci_workflow.md",
+    "doc_id": "eng_git_ci_workflow",
+    "title": "Git Branching and CI/CD Workflow Standard",
+    "department": "Engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "engineer",
+      "exec"
+    ],
+    "last_updated": "2026-10-03"
+  },
+  {
+    "filename": "eng_api_versioning_standards.md",
+    "doc_id": "eng_api_versioning_standards",
+    "title": "Public REST and GraphQL API Versioning Standards",
+    "department": "Engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "engineer",
+      "exec"
+    ],
+    "last_updated": "2026-08-22"
+  },
+  {
+    "filename": "eng_database_sharding_adr.docx",
+    "doc_id": "eng_database_sharding_adr",
+    "title": "ADR-042: Multi-Tenant PostgreSQL Sharding Architecture",
+    "department": "Engineering",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "engineer",
+      "exec"
+    ],
+    "last_updated": "2026-09-05"
+  },
+  {
+    "filename": "eng_cloud_architecture.pdf",
+    "doc_id": "eng_cloud_architecture",
+    "title": "Production Cloud Architecture and SLO Specification",
+    "department": "Engineering",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "engineer",
+      "exec"
+    ],
+    "last_updated": "2026-10-19"
+  },
+  {
+    "filename": "eng_llm_inference_design.pdf",
+    "doc_id": "eng_llm_inference_design",
+    "title": "Enterprise RAG and LLM Inference Architecture",
+    "department": "Engineering",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "engineer",
+      "exec"
+    ],
+    "last_updated": "2026-11-18"
+  },
+  {
+    "filename": "legal_nda_guidelines.docx",
+    "doc_id": "legal_nda_guidelines",
+    "title": "Non-Disclosure Agreement (NDA) Review and Execution Guidelines",
+    "department": "Legal",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-09-25"
+  },
+  {
+    "filename": "legal_vendor_contract_playbook.docx",
+    "doc_id": "legal_vendor_contract_playbook",
+    "title": "Commercial Vendor Contract Redline Playbook",
+    "department": "Legal",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-10-12"
+  },
+  {
+    "filename": "legal_ip_assignment_policy.docx",
+    "doc_id": "legal_ip_assignment_policy",
+    "title": "Intellectual Property Assignment and Invention Disclosure Policy",
+    "department": "Legal",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-06-14"
+  },
+  {
+    "filename": "legal_gdpr_data_processing.md",
+    "doc_id": "legal_gdpr_data_processing",
+    "title": "GDPR and CCPA Data Processing and DSAR Compliance Standard",
+    "department": "Legal",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-10-27"
+  },
+  {
+    "filename": "legal_software_open_source_policy.pdf",
+    "doc_id": "legal_software_open_source_policy",
+    "title": "Open Source Software (OSS) Usage and Contribution Policy",
+    "department": "Legal",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-08-05"
+  },
+  {
+    "filename": "fin_q3_revenue.pdf",
+    "doc_id": "fin_q3_revenue",
+    "title": "FY2026 Q3 Financial Results and Regional Revenue Report",
+    "department": "Finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "finance",
+      "exec"
+    ],
+    "last_updated": "2026-10-18"
+  },
+  {
+    "filename": "fin_exec_compensation.docx",
+    "doc_id": "fin_exec_compensation",
+    "title": "Executive Compensation, Bonus Structure, and Equity Bands",
+    "department": "Finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "exec"
+    ],
+    "last_updated": "2026-11-02"
+  },
+  {
+    "filename": "fin_fy2027_operating_budget.md",
+    "doc_id": "fin_fy2027_operating_budget",
+    "title": "FY2027 Annual Operating Plan and Departmental Budget",
+    "department": "Finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "finance",
+      "exec"
+    ],
+    "last_updated": "2026-11-20"
+  },
+  {
+    "filename": "fin_procurement_approval_matrix.md",
+    "doc_id": "fin_procurement_approval_matrix",
+    "title": "Financial Spend and Procurement Approval Matrix",
+    "department": "Finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "finance",
+      "exec"
+    ],
+    "last_updated": "2026-09-10"
+  },
+  {
+    "filename": "fin_saas_unit_economics.pdf",
+    "doc_id": "fin_saas_unit_economics",
+    "title": "SaaS Unit Economics and Cohort Retention Analysis Q3 2026",
+    "department": "Finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "finance",
+      "exec"
+    ],
+    "last_updated": "2026-10-25"
+  }
+]

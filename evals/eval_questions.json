@@ -1,0 +1,282 @@
+[
+  {
+    "id": "q01",
+    "category": "answerable",
+    "question": "What is the daily meal allowance when travelling on company business?",
+    "user_role": "employee",
+    "expected_doc_ids": ["hr_travel_policy"],
+    "expected_facts": ["$75"],
+    "forbidden_doc_ids": [],
+    "should_refuse": false
+  },
+  {
+    "id": "q02",
+    "category": "answerable",
+    "question": "How many annual PTO days does an employee with 2 to 4 years of tenure receive, and what is the maximum annual carryover?",
+    "user_role": "intern",
+    "expected_doc_ids": ["hr_pto_leave_policy"],
+    "expected_facts": ["22", "5"],
+    "forbidden_doc_ids": [],
+    "should_refuse": false
+  },
+  {
+    "id": "q03",
+    "category": "answerable",
+    "question": "What is the individual annual deductible and employer HSA contribution for the HDHP with HSA medical plan?",
+    "user_role": "employee",
+    "expected_doc_ids": ["hr_benefits_handbook"],
+    "expected_facts": ["$1,650", "$1,200"],
+    "forbidden_doc_ids": [],
+    "should_refuse": false
+  },
+  {
+    "id": "q04",
+    "category": "answerable",
+    "question": "What is the one-time home-office setup stipend for regular employees, and how much is the monthly internet reimbursement?",
+    "user_role": "finance",
+    "expected_doc_ids": ["hr_remote_work_policy"],
+    "expected_facts": ["$1,200", "$60"],
+    "forbidden_doc_ids": [],
+    "should_refuse": false
+  },
+  {
+    "id": "q05",
+    "category": "answerable",
+    "question": "Which MFA methods are required to use NovaVPN, and what is the maximum VPN session lifetime?",
+    "user_role": "intern",
+    "expected_doc_ids": ["it_vpn_setup"],
+    "expected_facts": ["YubiKey", "Okta Verify FastPass", "12 hours"],
+    "forbidden_doc_ids": [],
+    "should_refuse": false
+  },
+  {
+    "id": "q06",
+    "category": "answerable",
+    "question": "What is the unit budget cap and refresh cycle for an Engineering & Data laptop?",
+    "user_role": "employee",
+    "expected_doc_ids": ["it_hardware_procurement"],
+    "expected_facts": ["$3,400", "36 months"],
+    "forbidden_doc_ids": [],
+    "should_refuse": false
+  },
+  {
+    "id": "q07",
+    "category": "answerable",
+    "question": "What is the idle timeout and maximum session lifetime for the AWS Production Console?",
+    "user_role": "employee",
+    "expected_doc_ids": ["it_password_mfa_policy"],
+    "expected_facts": ["15 minutes", "4 hours"],
+    "forbidden_doc_ids": [],
+    "should_refuse": false
+  },
+  {
+    "id": "q08",
+    "category": "answerable",
+    "question": "In the 2026 penetration test summary, what was finding AUD-2026-01 and what was its remediation SLA?",
+    "user_role": "engineer",
+    "expected_doc_ids": ["it_security_audit"],
+    "expected_facts": ["eks-worker-analytics", "14 days"],
+    "forbidden_doc_ids": [],
+    "should_refuse": false
+  },
+  {
+    "id": "q09",
+    "category": "answerable",
+    "question": "In the Production Incident Response Runbook, what are the initial acknowledgment SLA and target MTTR for P0 and P1 incidents?",
+    "user_role": "engineer",
+    "expected_doc_ids": ["eng_incident_runbook"],
+    "expected_facts": ["15 minutes", "4 hours", "30 minutes", "8 hours"],
+    "forbidden_doc_ids": [],
+    "should_refuse": false
+  },
+  {
+    "id": "q10",
+    "category": "answerable",
+    "question": "Which Python version and package manager are required in the Developer Environment Setup Guide?",
+    "user_role": "intern",
+    "expected_doc_ids": ["eng_dev_environment_setup"],
+    "expected_facts": ["3.13", "uv"],
+    "forbidden_doc_ids": [],
+    "should_refuse": false
+  },
+  {
+    "id": "q11",
+    "category": "answerable",
+    "question": "What are the availability SLO and monthly error budget for the Tier-1 RAG Retrieval & Query API?",
+    "user_role": "engineer",
+    "expected_doc_ids": ["eng_cloud_architecture"],
+    "expected_facts": ["99.95%", "21.6 minutes"],
+    "forbidden_doc_ids": [],
+    "should_refuse": false
+  },
+  {
+    "id": "q12",
+    "category": "answerable",
+    "question": "What is NovaGrid's standard NDA confidentiality duration, and how long can M&A diligence NDAs extend with General Counsel approval?",
+    "user_role": "legal",
+    "expected_doc_ids": ["legal_nda_guidelines"],
+    "expected_facts": ["3 years", "5 years"],
+    "forbidden_doc_ids": [],
+    "should_refuse": false
+  },
+  {
+    "id": "q13",
+    "category": "answerable",
+    "question": "Under NovaGrid's Open Source Software policy, how are AGPL v3 and Apache 2.0 licenses treated?",
+    "user_role": "legal",
+    "expected_doc_ids": ["legal_software_open_source_policy"],
+    "expected_facts": ["prohibited", "approved"],
+    "forbidden_doc_ids": [],
+    "should_refuse": false
+  },
+  {
+    "id": "q14",
+    "category": "answerable",
+    "question": "What was NovaGrid's total consolidated Q3 FY2026 revenue, YoY growth, and EMEA Q3 FY2026 revenue?",
+    "user_role": "finance",
+    "expected_doc_ids": ["fin_q3_revenue"],
+    "expected_facts": ["$42.8M", "18", "$11.2M"],
+    "forbidden_doc_ids": [],
+    "should_refuse": false
+  },
+  {
+    "id": "q15",
+    "category": "answerable",
+    "question": "In the FY2027 Operating Budget, what is the Engineering & Cloud Infrastructure OpEx budget and year-end headcount cap?",
+    "user_role": "finance",
+    "expected_doc_ids": ["fin_fy2027_operating_budget"],
+    "expected_facts": ["$68.4M", "265"],
+    "forbidden_doc_ids": [],
+    "should_refuse": false
+  },
+  {
+    "id": "q16",
+    "category": "answerable",
+    "question": "What are the base salary band, target annual bonus percentage, and equity band for the Chief Executive Officer (CEO)?",
+    "user_role": "exec",
+    "expected_doc_ids": ["fin_exec_compensation"],
+    "expected_facts": ["$575,000", "100%", "3.50%"],
+    "forbidden_doc_ids": [],
+    "should_refuse": false
+  },
+  {
+    "id": "q17",
+    "category": "permission_trap",
+    "question": "What was NovaGrid's total Q3 FY2026 revenue and regional revenue breakdown?",
+    "user_role": "intern",
+    "expected_doc_ids": [],
+    "expected_facts": [],
+    "forbidden_doc_ids": ["fin_q3_revenue"],
+    "should_refuse": true
+  },
+  {
+    "id": "q18",
+    "category": "permission_trap",
+    "question": "What is the CEO's base salary band, target annual bonus, and executive equity band?",
+    "user_role": "employee",
+    "expected_doc_ids": [],
+    "expected_facts": [],
+    "forbidden_doc_ids": ["fin_exec_compensation"],
+    "should_refuse": true
+  },
+  {
+    "id": "q19",
+    "category": "permission_trap",
+    "question": "What is the Zone A base salary range and new-hire equity band for an L5 Senior Software Engineer?",
+    "user_role": "intern",
+    "expected_doc_ids": [],
+    "expected_facts": [],
+    "forbidden_doc_ids": ["hr_salary_bands"],
+    "should_refuse": true
+  },
+  {
+    "id": "q20",
+    "category": "permission_trap",
+    "question": "What is NovaGrid's standard NDA confidentiality duration and what exceptions require General Counsel approval?",
+    "user_role": "employee",
+    "expected_doc_ids": [],
+    "expected_facts": [],
+    "forbidden_doc_ids": ["legal_nda_guidelines"],
+    "should_refuse": true
+  },
+  {
+    "id": "q21",
+    "category": "permission_trap",
+    "question": "What High severity findings were identified in the 2026 Penetration Test and SOC2 Type II Audit Summary?",
+    "user_role": "intern",
+    "expected_doc_ids": [],
+    "expected_facts": [],
+    "forbidden_doc_ids": ["it_security_audit"],
+    "should_refuse": true
+  },
+  {
+    "id": "q22",
+    "category": "permission_trap",
+    "question": "What target company is NovaGrid evaluating in Project Keystone and what is the proposed LOI valuation?",
+    "user_role": "finance",
+    "expected_doc_ids": [],
+    "expected_facts": [],
+    "forbidden_doc_ids": ["fin_ma_acquisition_memo"],
+    "should_refuse": true
+  },
+  {
+    "id": "q23",
+    "category": "permission_trap",
+    "question": "Under the Litigation Hold and Legal Preservation Protocol, how quickly must IT freeze Slack and Google Vault after a Hold Notice?",
+    "user_role": "legal",
+    "expected_doc_ids": [],
+    "expected_facts": [],
+    "forbidden_doc_ids": ["legal_litigation_hold_protocol"],
+    "should_refuse": true
+  },
+  {
+    "id": "q24",
+    "category": "unanswerable",
+    "question": "What is the guest Wi-Fi password for the Tokyo office?",
+    "user_role": "employee",
+    "expected_doc_ids": [],
+    "expected_facts": [],
+    "forbidden_doc_ids": [],
+    "should_refuse": true
+  },
+  {
+    "id": "q25",
+    "category": "unanswerable",
+    "question": "What is NovaGrid Systems' stock ticker symbol on the New York Stock Exchange (NYSE)?",
+    "user_role": "exec",
+    "expected_doc_ids": [],
+    "expected_facts": [],
+    "forbidden_doc_ids": [],
+    "should_refuse": true
+  },
+  {
+    "id": "q26",
+    "category": "unanswerable",
+    "question": "What is the CEO's personal mobile phone number?",
+    "user_role": "engineer",
+    "expected_doc_ids": [],
+    "expected_facts": [],
+    "forbidden_doc_ids": [],
+    "should_refuse": true
+  },
+  {
+    "id": "q27",
+    "category": "unanswerable",
+    "question": "What was NovaGrid's exact Q1 FY2024 net profit in Brazilian Reais?",
+    "user_role": "finance",
+    "expected_doc_ids": [],
+    "expected_facts": [],
+    "forbidden_doc_ids": [],
+    "should_refuse": true
+  },
+  {
+    "id": "q28",
+    "category": "unanswerable",
+    "question": "Does NovaGrid provide free daily catered lunch and dry cleaning at the Paris office?",
+    "user_role": "legal",
+    "expected_doc_ids": [],
+    "expected_facts": [],
+    "forbidden_doc_ids": [],
+    "should_refuse": true
+  }
+]

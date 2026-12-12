@@ -1,0 +1,36 @@
+name: RAG Evaluation Suite
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  run-evals:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+        with:
+          enable-cache: true
+
+      - name: Sync project dependencies
+        run: uv sync
+
+      - name: Ingest documents into ChromaDB and BM25 cache
+        run: uv run python rag_pipeline.py --ingest
+
+      - name: Run automated RAG evaluations
+        env:
+          COHERE_API_KEY: ${{ secrets.COHERE_API_KEY }}
+        run: uv run python evals/run_evals.py
+
+      - name: Upload evaluation results artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-results
+          path: evals/results.json

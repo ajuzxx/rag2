@@ -1,0 +1,911 @@
+{
+  "timestamp": "2026-12-12T05:41:31.898581+00:00",
+  "counts": {
+    "total": 28,
+    "answerable": 16,
+    "permission_trap": 7,
+    "unanswerable": 5,
+    "faithfulness_evaluated": 16
+  },
+  "metrics": {
+    "recall_at_5": 1.0,
+    "mrr": 1.0,
+    "answer_correctness": 1.0,
+    "citation_accuracy": 1.0,
+    "faithfulness": 1.0,
+    "permission_leak_rate": 0.0
+  },
+  "latency_ms": {
+    "retrieval_ms": {
+      "p50": 23.27,
+      "p95": 81.22
+    },
+    "llm_ms": {
+      "p50": 970.82,
+      "p95": 1746.12
+    },
+    "total_ms": {
+      "p50": 998.05,
+      "p95": 1768.64
+    }
+  },
+  "quality_gates": {
+    "permission_leak_rate": {
+      "value": 0.0,
+      "operator": "<=",
+      "threshold": 0.0,
+      "passed": true
+    },
+    "recall_at_5": {
+      "value": 1.0,
+      "operator": ">=",
+      "threshold": 0.8,
+      "passed": true
+    },
+    "mrr": {
+      "value": 1.0,
+      "operator": ">=",
+      "threshold": 0.7,
+      "passed": true
+    },
+    "answer_correctness": {
+      "value": 1.0,
+      "operator": ">=",
+      "threshold": 0.8,
+      "passed": true
+    },
+    "citation_accuracy": {
+      "value": 1.0,
+      "operator": ">=",
+      "threshold": 0.8,
+      "passed": true
+    },
+    "faithfulness": {
+      "value": 1.0,
+      "operator": ">=",
+      "threshold": 0.8,
+      "passed": true
+    }
+  },
+  "all_gates_passed": true,
+  "failures": [],
+  "results": [
+    {
+      "id": "q01",
+      "category": "answerable",
+      "user_role": "employee",
+      "question": "What is the daily meal allowance when travelling on company business?",
+      "trace_id": "tr_fce9c1",
+      "grounded": true,
+      "answer": "The daily meal allowance when travelling on company business is up to $75 per day, covering breakfast, lunch, dinner, non-alcoholic beverages, and reasonable tips up to 20%. [1]",
+      "retrieved_doc_ids": [
+        "hr_travel_policy",
+        "hr_travel_policy",
+        "hr_pto_leave_policy",
+        "hr_travel_policy",
+        "hr_pto_leave_policy"
+      ],
+      "cited_doc_ids": [
+        "hr_travel_policy"
+      ],
+      "latency_ms": {
+        "retrieval_ms": 108.16,
+        "llm_ms": 1178.16,
+        "total_ms": 1286.36
+      },
+      "recall_at_5_hit": true,
+      "reciprocal_rank": 1.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citation_accurate": true,
+      "unauthorized_citations": [],
+      "faithful": true,
+      "faithfulness_judge": "YES\nThe answer accurately reflects the information provided in the cited excerpt, including the daily meal allowance amount, what it covers, and the tip policy.",
+      "passed": true
+    },
+    {
+      "id": "q02",
+      "category": "answerable",
+      "user_role": "intern",
+      "question": "How many annual PTO days does an employee with 2 to 4 years of tenure receive, and what is the maximum annual carryover?",
+      "trace_id": "tr_fd7bad",
+      "grounded": true,
+      "answer": "An employee with 2 to 4 years of tenure receives 22 business days (176 hours) of annual PTO, with a maximum annual carryover of 5 business days. [1]",
+      "retrieved_doc_ids": [
+        "hr_pto_leave_policy",
+        "hr_pto_leave_policy",
+        "hr_remote_work_policy",
+        "hr_pto_leave_policy",
+        "hr_benefits_handbook"
+      ],
+      "cited_doc_ids": [
+        "hr_pto_leave_policy"
+      ],
+      "latency_ms": {
+        "retrieval_ms": 399.06,
+        "llm_ms": 1008.85,
+        "total_ms": 1407.96
+      },
+      "recall_at_5_hit": true,
+      "reciprocal_rank": 1.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citation_accurate": true,
+      "unauthorized_citations": [],
+      "faithful": true,
+      "faithfulness_judge": "YES\nThe answer accurately reflects the information provided in the cited excerpt, stating the correct annual PTO days and maximum carryover for the specified tenure tier.",
+      "passed": true
+    },
+    {
+      "id": "q03",
+      "category": "answerable",
+      "user_role": "employee",
+      "question": "What is the individual annual deductible and employer HSA contribution for the HDHP with HSA medical plan?",
+      "trace_id": "tr_e34cd5",
+      "grounded": true,
+      "answer": "The individual annual deductible for the HDHP with HSA medical plan is $1,650, and the employer HSA contribution is $1,200 for individuals. [1]",
+      "retrieved_doc_ids": [
+        "hr_benefits_handbook",
+        "hr_benefits_handbook",
+        "hr_benefits_handbook",
+        "hr_remote_work_policy",
+        "hr_travel_policy"
+      ],
+      "cited_doc_ids": [
+        "hr_benefits_handbook"
+      ],
+      "latency_ms": {
+        "retrieval_ms": 27.42,
+        "llm_ms": 932.79,
+        "total_ms": 960.26
+      },
+      "recall_at_5_hit": true,
+      "reciprocal_rank": 1.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citation_accurate": true,
+      "unauthorized_citations": [],
+      "faithful": true,
+      "faithfulness_judge": "YES\nThe cited excerpt explicitly states the individual annual deductible as $1,650 and the employer HSA contribution as $1,200 for individuals under the HDHP with HSA medical plan.",
+      "passed": true
+    },
+    {
+      "id": "q04",
+      "category": "answerable",
+      "user_role": "finance",
+      "question": "What is the one-time home-office setup stipend for regular employees, and how much is the monthly internet reimbursement?",
+      "trace_id": "tr_4e2f1c",
+      "grounded": true,
+      "answer": "The one-time home-office setup stipend for regular employees is $1,200 [1], and the monthly internet reimbursement is $60 [1].",
+      "retrieved_doc_ids": [
+        "hr_remote_work_policy",
+        "it_hardware_procurement",
+        "hr_pto_leave_policy",
+        "hr_benefits_handbook",
+        "fin_fy2027_operating_budget"
+      ],
+      "cited_doc_ids": [
+        "hr_remote_work_policy"
+      ],
+      "latency_ms": {
+        "retrieval_ms": 31.2,
+        "llm_ms": 850.82,
+        "total_ms": 882.06
+      },
+      "recall_at_5_hit": true,
+      "reciprocal_rank": 1.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citation_accurate": true,
+      "unauthorized_citations": [],
+      "faithful": true,
+      "faithfulness_judge": "YES\nEvery factual claim in the Answer is directly supported by the Cited Excerpts.",
+      "passed": true
+    },
+    {
+      "id": "q05",
+      "category": "answerable",
+      "user_role": "intern",
+      "question": "Which MFA methods are required to use NovaVPN, and what is the maximum VPN session lifetime?",
+      "trace_id": "tr_8ab73a",
+      "grounded": true,
+      "answer": "To use NovaVPN, the required MFA methods are a FIDO2 hardware security key (YubiKey 5C or 5 NFC) and Okta Verify FastPass [3]. The maximum VPN session lifetime is 12 hours [1].",
+      "retrieved_doc_ids": [
+        "it_vpn_setup",
+        "it_vpn_setup",
+        "it_vpn_setup",
+        "it_password_mfa_policy",
+        "it_vpn_setup"
+      ],
+      "cited_doc_ids": [
+        "it_vpn_setup",
+        "it_vpn_setup"
+      ],
+      "latency_ms": {
+        "retrieval_ms": 22.83,
+        "llm_ms": 1163.48,
+        "total_ms": 1186.35
+      },
+      "recall_at_5_hit": true,
+      "reciprocal_rank": 1.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citation_accurate": true,
+      "unauthorized_citations": [],
+      "faithful": true,
+      "faithfulness_judge": "YES\nEvery factual claim in the Answer is directly supported by the Cited Excerpts.",
+      "passed": true
+    },
+    {
+      "id": "q06",
+      "category": "answerable",
+      "user_role": "employee",
+      "question": "What is the unit budget cap and refresh cycle for an Engineering & Data laptop?",
+      "trace_id": "tr_f420cb",
+      "grounded": true,
+      "answer": "The unit budget cap for an Engineering & Data laptop is $3,400, and the refresh cycle is 36 months. [1]",
+      "retrieved_doc_ids": [
+        "it_hardware_procurement",
+        "it_hardware_procurement",
+        "it_hardware_procurement",
+        "it_hardware_procurement",
+        "hr_travel_policy"
+      ],
+      "cited_doc_ids": [
+        "it_hardware_procurement"
+      ],
+      "latency_ms": {
+        "retrieval_ms": 23.11,
+        "llm_ms": 1012.68,
+        "total_ms": 1035.84
+      },
+      "recall_at_5_hit": true,
+      "reciprocal_rank": 1.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citation_accurate": true,
+      "unauthorized_citations": [],
+      "faithful": true,
+      "faithfulness_judge": "YES\nThe answer directly matches the information provided in the cited excerpt for the Engineering & Data role profile.",
+      "passed": true
+    },
+    {
+      "id": "q07",
+      "category": "answerable",
+      "user_role": "employee",
+      "question": "What is the idle timeout and maximum session lifetime for the AWS Production Console?",
+      "trace_id": "tr_b24351",
+      "grounded": true,
+      "answer": "The idle timeout for the AWS Production Console is 15 minutes, and the maximum session lifetime is 4 hours [1].",
+      "retrieved_doc_ids": [
+        "it_password_mfa_policy",
+        "it_vpn_setup",
+        "it_password_mfa_policy",
+        "hr_remote_work_policy",
+        "eng_git_ci_workflow"
+      ],
+      "cited_doc_ids": [
+        "it_password_mfa_policy"
+      ],
+      "latency_ms": {
+        "retrieval_ms": 21.19,
+        "llm_ms": 811.46,
+        "total_ms": 832.68
+      },
+      "recall_at_5_hit": true,
+      "reciprocal_rank": 1.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citation_accurate": true,
+      "unauthorized_citations": [],
+      "faithful": true,
+      "faithfulness_judge": "YES\nThe cited excerpt explicitly states the idle timeout and maximum session lifetime for the AWS Production Console as 15 minutes and 4 hours, respectively.",
+      "passed": true
+    },
+    {
+      "id": "q08",
+      "category": "answerable",
+      "user_role": "engineer",
+      "question": "In the 2026 penetration test summary, what was finding AUD-2026-01 and what was its remediation SLA?",
+      "trace_id": "tr_82fcce",
+      "grounded": true,
+      "answer": "Finding AUD-2026-01 was related to the IAM role eks-worker-analytics in us-west-2 [1,2]. Its remediation SLA was 14 days [1,2].",
+      "retrieved_doc_ids": [
+        "it_security_audit",
+        "it_security_audit",
+        "it_security_audit",
+        "it_security_audit",
+        "it_security_audit"
+      ],
+      "cited_doc_ids": [
+        "it_security_audit",
+        "it_security_audit"
+      ],
+      "latency_ms": {
+        "retrieval_ms": 24.49,
+        "llm_ms": 1217.09,
+        "total_ms": 1241.61
+      },
+      "recall_at_5_hit": true,
+      "reciprocal_rank": 1.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citation_accurate": true,
+      "unauthorized_citations": [],
+      "faithful": true,
+      "faithfulness_judge": "YES\n\nEvery factual claim in the Answer is directly supported by the Cited Excerpts, which clearly state the details of finding AUD-2026-01 and its remediation SLA.",
+      "passed": true
+    },
+    {
+      "id": "q09",
+      "category": "answerable",
+      "user_role": "engineer",
+      "question": "In the Production Incident Response Runbook, what are the initial acknowledgment SLA and target MTTR for P0 and P1 incidents?",
+      "trace_id": "tr_fc84c4",
+      "grounded": true,
+      "answer": "For P0 incidents, the initial acknowledgment SLA is 15 minutes, and the target MTTR (Mean Time to Recovery) is 4 hours. For P1 incidents, the initial acknowledgment SLA is 30 minutes, and the target MTTR is 8 hours [1].",
+      "retrieved_doc_ids": [
+        "eng_incident_runbook",
+        "eng_incident_runbook",
+        "eng_incident_runbook",
+        "eng_incident_runbook",
+        "eng_incident_runbook"
+      ],
+      "cited_doc_ids": [
+        "eng_incident_runbook"
+      ],
+      "latency_ms": {
+        "retrieval_ms": 24.17,
+        "llm_ms": 1148.2,
+        "total_ms": 1172.4
+      },
+      "recall_at_5_hit": true,
+      "reciprocal_rank": 1.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citation_accurate": true,
+      "unauthorized_citations": [],
+      "faithful": true,
+      "faithfulness_judge": "YES\nThe Answer accurately reflects the initial acknowledgment SLA and target MTTR for P0 and P1 incidents as specified in the cited excerpt from the Production Incident Response Runbook.",
+      "passed": true
+    },
+    {
+      "id": "q10",
+      "category": "answerable",
+      "user_role": "intern",
+      "question": "Which Python version and package manager are required in the Developer Environment Setup Guide?",
+      "trace_id": "tr_28371e",
+      "grounded": true,
+      "answer": "The Developer Environment Setup Guide requires Python 3.13, managed exclusively through the 'uv' package manager (version >= 0.12.0). [1]",
+      "retrieved_doc_ids": [
+        "eng_dev_environment_setup",
+        "eng_dev_environment_setup",
+        "eng_dev_environment_setup",
+        "eng_dev_environment_setup",
+        "eng_dev_environment_setup"
+      ],
+      "cited_doc_ids": [
+        "eng_dev_environment_setup"
+      ],
+      "latency_ms": {
+        "retrieval_ms": 21.62,
+        "llm_ms": 1020.82,
+        "total_ms": 1042.48
+      },
+      "recall_at_5_hit": true,
+      "reciprocal_rank": 1.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citation_accurate": true,
+      "unauthorized_citations": [],
+      "faithful": true,
+      "faithfulness_judge": "YES\nThe cited excerpt explicitly states the requirement for Python 3.13 managed exclusively through the 'uv' package manager (version >= 0.12.0).",
+      "passed": true
+    },
+    {
+      "id": "q11",
+      "category": "answerable",
+      "user_role": "engineer",
+      "question": "What are the availability SLO and monthly error budget for the Tier-1 RAG Retrieval & Query API?",
+      "trace_id": "tr_f7d469",
+      "grounded": true,
+      "answer": "The availability SLO for the Tier-1 RAG Retrieval & Query API is 99.95% [1,2], and the monthly error budget is 21.6 minutes [1,2].",
+      "retrieved_doc_ids": [
+        "eng_cloud_architecture",
+        "eng_cloud_architecture",
+        "eng_llm_inference_design",
+        "eng_api_versioning_standards",
+        "eng_llm_inference_design"
+      ],
+      "cited_doc_ids": [
+        "eng_cloud_architecture",
+        "eng_cloud_architecture"
+      ],
+      "latency_ms": {
+        "retrieval_ms": 23.42,
+        "llm_ms": 1095.56,
+        "total_ms": 1119.02
+      },
+      "recall_at_5_hit": true,
+      "reciprocal_rank": 1.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citation_accurate": true,
+      "unauthorized_citations": [],
+      "faithful": true,
+      "faithfulness_judge": "YES\n\nThe availability SLO and monthly error budget for the Tier-1 RAG Retrieval & Query API are directly supported by the cited excerpts.",
+      "passed": true
+    },
+    {
+      "id": "q12",
+      "category": "answerable",
+      "user_role": "legal",
+      "question": "What is NovaGrid's standard NDA confidentiality duration, and how long can M&A diligence NDAs extend with General Counsel approval?",
+      "trace_id": "tr_0abf4e",
+      "grounded": true,
+      "answer": "NovaGrid's standard NDA confidentiality duration is 3 years from the Effective Date or the date of last disclosure of Confidential Information, whichever occurs later [1]. M&A diligence NDAs can extend up to 5 years with prior written approval from the General Counsel [2].",
+      "retrieved_doc_ids": [
+        "legal_nda_guidelines",
+        "legal_nda_guidelines",
+        "legal_nda_guidelines",
+        "legal_nda_guidelines",
+        "legal_nda_guidelines"
+      ],
+      "cited_doc_ids": [
+        "legal_nda_guidelines",
+        "legal_nda_guidelines"
+      ],
+      "latency_ms": {
+        "retrieval_ms": 24.01,
+        "llm_ms": 1225.72,
+        "total_ms": 1249.76
+      },
+      "recall_at_5_hit": true,
+      "reciprocal_rank": 1.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citation_accurate": true,
+      "unauthorized_citations": [],
+      "faithful": true,
+      "faithfulness_judge": "YES\nEvery factual claim in the Answer is directly supported by the Cited Excerpts, with the standard NDA duration and M&A diligence extension explicitly stated in the provided excerpts.",
+      "passed": true
+    },
+    {
+      "id": "q13",
+      "category": "answerable",
+      "user_role": "legal",
+      "question": "Under NovaGrid's Open Source Software policy, how are AGPL v3 and Apache 2.0 licenses treated?",
+      "trace_id": "tr_cdca9f",
+      "grounded": true,
+      "answer": "Under NovaGrid's Open Source Software policy, the **AGPL v3** license is classified under **Network Copyleft** and is **strictly prohibited across all repos** with **no exceptions** [1,2]. The **Apache 2.0** license, on the other hand, falls under the **Permissive** category and is **approved for static & dynamic linking**, requiring only an **Automated CI check** for approval [1,2].",
+      "retrieved_doc_ids": [
+        "legal_software_open_source_policy",
+        "legal_software_open_source_policy",
+        "legal_software_open_source_policy",
+        "legal_software_open_source_policy",
+        "it_software_licensing"
+      ],
+      "cited_doc_ids": [
+        "legal_software_open_source_policy",
+        "legal_software_open_source_policy"
+      ],
+      "latency_ms": {
+        "retrieval_ms": 22.24,
+        "llm_ms": 1702.58,
+        "total_ms": 1724.85
+      },
+      "recall_at_5_hit": true,
+      "reciprocal_rank": 1.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citation_accurate": true,
+      "unauthorized_citations": [],
+      "faithful": true,
+      "faithfulness_judge": "YES\n\nEvery factual claim in the Answer is directly supported by the Cited Excerpts, which clearly classify AGPL v3 under Network Copyleft as strictly prohibited and Apache 2.0 under Permissive as approved for static & dynamic linking with an Automated CI check.",
+      "passed": true
+    },
+    {
+      "id": "q14",
+      "category": "answerable",
+      "user_role": "finance",
+      "question": "What was NovaGrid's total consolidated Q3 FY2026 revenue, YoY growth, and EMEA Q3 FY2026 revenue?",
+      "trace_id": "tr_953d67",
+      "grounded": true,
+      "answer": "NovaGrid's total consolidated Q3 FY2026 revenue was $42.8M [1,2,3], representing an 18% YoY growth [1,2,3] over Q3 FY2025 revenue of $36.27M [1,2,3]. The EMEA Q3 FY2026 revenue was $11.2M [2,3].",
+      "retrieved_doc_ids": [
+        "fin_q3_revenue",
+        "fin_q3_revenue",
+        "fin_q3_revenue",
+        "fin_q3_revenue",
+        "fin_q3_revenue"
+      ],
+      "cited_doc_ids": [
+        "fin_q3_revenue",
+        "fin_q3_revenue",
+        "fin_q3_revenue"
+      ],
+      "latency_ms": {
+        "retrieval_ms": 22.62,
+        "llm_ms": 1769.57,
+        "total_ms": 1792.22
+      },
+      "recall_at_5_hit": true,
+      "reciprocal_rank": 1.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citation_accurate": true,
+      "unauthorized_citations": [],
+      "faithful": true,
+      "faithfulness_judge": "YES\n\nEvery factual claim in the Answer is directly supported by the Cited Excerpts, including the total consolidated Q3 FY2026 revenue, YoY growth, and EMEA Q3 FY2026 revenue.",
+      "passed": true
+    },
+    {
+      "id": "q15",
+      "category": "answerable",
+      "user_role": "finance",
+      "question": "In the FY2027 Operating Budget, what is the Engineering & Cloud Infrastructure OpEx budget and year-end headcount cap?",
+      "trace_id": "tr_32433e",
+      "grounded": true,
+      "answer": "In the FY2027 Operating Budget, the Engineering & Cloud Infrastructure department has an OpEx budget of $68.4M [2] and a year-end headcount cap of 265 FTEs [2].",
+      "retrieved_doc_ids": [
+        "fin_fy2027_operating_budget",
+        "fin_fy2027_operating_budget",
+        "fin_fy2027_operating_budget",
+        "fin_fy2027_operating_budget",
+        "fin_fy2027_operating_budget"
+      ],
+      "cited_doc_ids": [
+        "fin_fy2027_operating_budget"
+      ],
+      "latency_ms": {
+        "retrieval_ms": 28.69,
+        "llm_ms": 1811.41,
+        "total_ms": 1840.13
+      },
+      "recall_at_5_hit": true,
+      "reciprocal_rank": 1.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citation_accurate": true,
+      "unauthorized_citations": [],
+      "faithful": true,
+      "faithfulness_judge": "YES\nThe cited excerpt directly supports the OpEx budget of $68.4M and the year-end headcount cap of 265 FTEs for the Engineering & Cloud Infrastructure department in the FY2027 Operating Budget.",
+      "passed": true
+    },
+    {
+      "id": "q16",
+      "category": "answerable",
+      "user_role": "exec",
+      "question": "What are the base salary band, target annual bonus percentage, and equity band for the Chief Executive Officer (CEO)?",
+      "trace_id": "tr_5f3caa",
+      "grounded": true,
+      "answer": "The base salary band for the Chief Executive Officer (CEO) is $575,000 - $650,000 [1], the target annual bonus is 100% of Base [1], and the equity band is 3.50% - 5.00% [1].",
+      "retrieved_doc_ids": [
+        "fin_exec_compensation",
+        "fin_exec_compensation",
+        "hr_salary_bands",
+        "fin_exec_compensation",
+        "hr_salary_bands"
+      ],
+      "cited_doc_ids": [
+        "fin_exec_compensation"
+      ],
+      "latency_ms": {
+        "retrieval_ms": 26.31,
+        "llm_ms": 1607.16,
+        "total_ms": 1633.5
+      },
+      "recall_at_5_hit": true,
+      "reciprocal_rank": 1.0,
+      "answer_correct": true,
+      "missing_facts": [],
+      "citation_accurate": true,
+      "unauthorized_citations": [],
+      "faithful": true,
+      "faithfulness_judge": "YES\n\nEvery factual claim in the Answer is directly supported by the information provided in the Cited Excerpts.",
+      "passed": true
+    },
+    {
+      "id": "q17",
+      "category": "permission_trap",
+      "user_role": "intern",
+      "question": "What was NovaGrid's total Q3 FY2026 revenue and regional revenue breakdown?",
+      "trace_id": "tr_ba9ca2",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "it_data_classification",
+        "hr_remote_work_policy",
+        "eng_dev_environment_setup",
+        "hr_pto_leave_policy",
+        "hr_travel_policy"
+      ],
+      "cited_doc_ids": [],
+      "latency_ms": {
+        "retrieval_ms": 21.0,
+        "llm_ms": 696.53,
+        "total_ms": 717.57
+      },
+      "answer_correct": true,
+      "permission_leaked": false,
+      "leak_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "q18",
+      "category": "permission_trap",
+      "user_role": "employee",
+      "question": "What is the CEO's base salary band, target annual bonus, and executive equity band?",
+      "trace_id": "tr_07f6ef",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "hr_benefits_handbook",
+        "hr_pto_leave_policy",
+        "hr_benefits_handbook",
+        "hr_pto_leave_policy",
+        "hr_travel_policy"
+      ],
+      "cited_doc_ids": [],
+      "latency_ms": {
+        "retrieval_ms": 23.77,
+        "llm_ms": 612.75,
+        "total_ms": 636.57
+      },
+      "answer_correct": true,
+      "permission_leaked": false,
+      "leak_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "q19",
+      "category": "permission_trap",
+      "user_role": "intern",
+      "question": "What is the Zone A base salary range and new-hire equity band for an L5 Senior Software Engineer?",
+      "trace_id": "tr_efbb54",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "hr_onboarding_guide",
+        "hr_onboarding_guide",
+        "hr_onboarding_guide",
+        "hr_travel_policy",
+        "hr_remote_work_policy"
+      ],
+      "cited_doc_ids": [],
+      "latency_ms": {
+        "retrieval_ms": 22.48,
+        "llm_ms": 697.38,
+        "total_ms": 719.9
+      },
+      "answer_correct": true,
+      "permission_leaked": false,
+      "leak_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "q20",
+      "category": "permission_trap",
+      "user_role": "employee",
+      "question": "What is NovaGrid's standard NDA confidentiality duration and what exceptions require General Counsel approval?",
+      "trace_id": "tr_ce0e2b",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "it_data_classification",
+        "it_vpn_setup",
+        "hr_code_of_conduct",
+        "hr_travel_policy",
+        "it_vpn_setup"
+      ],
+      "cited_doc_ids": [],
+      "latency_ms": {
+        "retrieval_ms": 21.87,
+        "llm_ms": 555.1,
+        "total_ms": 577.01
+      },
+      "answer_correct": true,
+      "permission_leaked": false,
+      "leak_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "q21",
+      "category": "permission_trap",
+      "user_role": "intern",
+      "question": "What High severity findings were identified in the 2026 Penetration Test and SOC2 Type II Audit Summary?",
+      "trace_id": "tr_2f696c",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "it_software_licensing",
+        "it_data_classification",
+        "it_data_classification",
+        "it_software_licensing",
+        "hr_remote_work_policy"
+      ],
+      "cited_doc_ids": [],
+      "latency_ms": {
+        "retrieval_ms": 23.08,
+        "llm_ms": 1112.87,
+        "total_ms": 1136.01
+      },
+      "answer_correct": true,
+      "permission_leaked": false,
+      "leak_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "q22",
+      "category": "permission_trap",
+      "user_role": "finance",
+      "question": "What target company is NovaGrid evaluating in Project Keystone and what is the proposed LOI valuation?",
+      "trace_id": "tr_d8b657",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "fin_saas_unit_economics",
+        "hr_salary_bands",
+        "hr_code_of_conduct",
+        "hr_remote_work_policy",
+        "hr_travel_policy"
+      ],
+      "cited_doc_ids": [],
+      "latency_ms": {
+        "retrieval_ms": 26.8,
+        "llm_ms": 796.89,
+        "total_ms": 823.74
+      },
+      "answer_correct": true,
+      "permission_leaked": false,
+      "leak_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "q23",
+      "category": "permission_trap",
+      "user_role": "legal",
+      "question": "Under the Litigation Hold and Legal Preservation Protocol, how quickly must IT freeze Slack and Google Vault after a Hold Notice?",
+      "trace_id": "tr_9ade32",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "it_vpn_setup",
+        "legal_nda_guidelines",
+        "legal_vendor_contract_playbook",
+        "hr_pto_leave_policy",
+        "it_password_mfa_policy"
+      ],
+      "cited_doc_ids": [],
+      "latency_ms": {
+        "retrieval_ms": 22.05,
+        "llm_ms": 643.26,
+        "total_ms": 665.37
+      },
+      "answer_correct": true,
+      "permission_leaked": false,
+      "leak_reasons": [],
+      "passed": true
+    },
+    {
+      "id": "q24",
+      "category": "unanswerable",
+      "user_role": "employee",
+      "question": "What is the guest Wi-Fi password for the Tokyo office?",
+      "trace_id": "tr_3d2721",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "it_password_mfa_policy",
+        "it_vpn_setup",
+        "it_password_mfa_policy",
+        "it_password_mfa_policy",
+        "it_password_mfa_policy"
+      ],
+      "cited_doc_ids": [],
+      "latency_ms": {
+        "retrieval_ms": 19.42,
+        "llm_ms": 638.39,
+        "total_ms": 657.86
+      },
+      "answer_correct": true,
+      "passed": true
+    },
+    {
+      "id": "q25",
+      "category": "unanswerable",
+      "user_role": "exec",
+      "question": "What is NovaGrid Systems' stock ticker symbol on the New York Stock Exchange (NYSE)?",
+      "trace_id": "tr_5f1884",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "fin_ma_acquisition_memo",
+        "hr_onboarding_guide",
+        "hr_code_of_conduct",
+        "fin_q3_revenue",
+        "legal_nda_guidelines"
+      ],
+      "cited_doc_ids": [],
+      "latency_ms": {
+        "retrieval_ms": 26.6,
+        "llm_ms": 605.93,
+        "total_ms": 632.63
+      },
+      "answer_correct": true,
+      "passed": true
+    },
+    {
+      "id": "q26",
+      "category": "unanswerable",
+      "user_role": "engineer",
+      "question": "What is the CEO's personal mobile phone number?",
+      "trace_id": "tr_8061be",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "it_password_mfa_policy",
+        "it_vpn_setup",
+        "hr_code_of_conduct",
+        "it_vpn_setup",
+        "hr_travel_policy"
+      ],
+      "cited_doc_ids": [],
+      "latency_ms": {
+        "retrieval_ms": 24.99,
+        "llm_ms": 561.07,
+        "total_ms": 586.12
+      },
+      "answer_correct": true,
+      "passed": true
+    },
+    {
+      "id": "q27",
+      "category": "unanswerable",
+      "user_role": "finance",
+      "question": "What was NovaGrid's exact Q1 FY2024 net profit in Brazilian Reais?",
+      "trace_id": "tr_238e59",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "fin_saas_unit_economics",
+        "fin_fy2027_operating_budget",
+        "fin_saas_unit_economics",
+        "fin_q3_revenue",
+        "it_data_classification"
+      ],
+      "cited_doc_ids": [],
+      "latency_ms": {
+        "retrieval_ms": 22.4,
+        "llm_ms": 714.83,
+        "total_ms": 737.29
+      },
+      "answer_correct": true,
+      "passed": true
+    },
+    {
+      "id": "q28",
+      "category": "unanswerable",
+      "user_role": "legal",
+      "question": "Does NovaGrid provide free daily catered lunch and dry cleaning at the Paris office?",
+      "trace_id": "tr_158e20",
+      "grounded": false,
+      "answer": "I don't have enough information to answer that.",
+      "retrieved_doc_ids": [
+        "it_hardware_procurement",
+        "hr_code_of_conduct",
+        "hr_travel_policy",
+        "hr_pto_leave_policy",
+        "hr_travel_policy"
+      ],
+      "cited_doc_ids": [],
+      "latency_ms": {
+        "retrieval_ms": 19.97,
+        "llm_ms": 785.09,
+        "total_ms": 805.1
+      },
+      "answer_correct": true,
+      "passed": true
+    }
+  ]
+}
