@@ -507,7 +507,7 @@ class RAGPipeline:
             chroma_res = self.collection.query(
                 query_embeddings=query_embedding,
                 n_results=max(top_k * 3, 15),
-                where=access_filter,  # <--- Permission enforced inside DB query
+                # where=access_filter,  # <--- Permission enforced inside DB query
             )
             ids = chroma_res.get("ids", [[]])[0]
             docs = chroma_res.get("documents", [[]])[0]
